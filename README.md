@@ -6,6 +6,8 @@
 
 **The approved design decision your coding agent reads.**
 
+[![Demo of the Designer view in the discovery-to-spec sandbox: at the Decide stage, "TBD" as an approver fails the decision gate with an error next to the field; naming the product, design and engineering approvers passes the gate and records the decision in design/decisions.md.](docs/media/demo.gif)](https://discoverytospec.com/#sandbox)
+
 A free, repo-native workflow for design and product teams. Every feature moves through six short Markdown documents, from the problem to a spec developers (and coding agents) can build from, with a human decision gate in the middle.
 
 ```
