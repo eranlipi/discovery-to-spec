@@ -1,0 +1,95 @@
+<!doctype html>
+<!--
+  GitHub social preview for discovery-to-spec: 1280 x 640, rendered to social-preview.png.
+  Colors and fonts come from the website (site/src/styles.css, light theme).
+  All text stays at least 80px from every edge, because some sites crop the image.
+
+  Re-render after editing (from the repository root, needs network for Google Fonts):
+    npx playwright screenshot --viewport-size=1280,640 --wait-for-timeout=1500 \
+      "file://$PWD/docs/media/social-preview.html" docs/media/social-preview.png
+  Then upload it in the repository's Settings > General > Social preview.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>discovery-to-spec social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=block">
+<style>
+  :root {
+    --bg: #F4F5F7;
+    --surface: #FFFFFF;
+    --line: #D9DDE4;
+    --dot: #CDD2DA;
+    --text: #14171C;
+    --muted: #525A69;
+    --accent: #CC1F69;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+    --sans: 'IBM Plex Sans', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    background-color: var(--bg);
+    background-image: radial-gradient(var(--dot) 1.2px, transparent 1.5px);
+    background-size: 22px 22px;
+    color: var(--text);
+    font-family: var(--sans);
+  }
+  /* The safe area: every piece of text sits inside it. */
+  .safe {
+    position: absolute;
+    inset: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 16px; font: 600 34px/1 var(--mono); letter-spacing: -0.02em; }
+  .brand svg { width: 40px; height: 40px; color: var(--text); }
+  .brand .handle { fill: var(--surface); stroke: var(--accent); stroke-width: 1.2; }
+  h1 {
+    margin: 0;
+    max-width: 1000px;
+    font: 600 66px/1.08 var(--mono);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  .flow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font: 500 26px/1 var(--mono);
+  }
+  .flow li { white-space: nowrap; }
+  .flow .arrow { color: var(--muted); font-weight: 400; }
+  .flow .gate {
+    color: var(--accent);
+    padding: 9px 14px;
+    border: 1.5px solid var(--accent);
+    border-radius: 6px;
+    background: var(--surface);
+  }
+</style>
+</head>
+<body>
+  <div class="safe">
+    <div class="brand">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"></rect><rect x="1" y="1" width="4" height="4" class="handle"></rect><rect x="15" y="1" width="4" height="4" class="handle"></rect><rect x="1" y="15" width="4" height="4" class="handle"></rect><rect x="15" y="15" width="4" height="4" class="handle"></rect></svg>
+      <span>discovery-to-spec</span>
+    </div>
+    <h1>The approved design decision your coding agent reads.</h1>
+    <ol class="flow" aria-label="Workflow">
+      <li>frame</li><li class="arrow">→</li>
+      <li>research</li><li class="arrow">→</li>
+      <li>options</li><li class="arrow">→</li>
+      <li class="gate">decide</li><li class="arrow">→</li>
+      <li>spec</li><li class="arrow">→</li>
+      <li>handoff</li>
+    </ol>
+  </div>
+</body>
+</html>
