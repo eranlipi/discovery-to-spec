@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10.1 (2026-12-10)
+
+The skills install nothing on their own.
+
+- **A repository without d2s:** a skill no longer offers to run `npx discovery-to-spec init`. It says the repository isn't set up, gives you the two commands (`npm i -D discovery-to-spec`, then `npx d2s init`), and runs them only if you ask.
+- **The command in `.d2s.json`:** a skill runs `cli` only when it is a d2s command (`d2s` or `discovery-to-spec`, on its own or through `npx`, `pnpm`, `yarn` or `node`). Anything else it shows you and asks first.
+- **The Claude Code plugin's listing:** `plugin.json` now names the icon, the documentation, the support page and the privacy policy for the Claude plugin directory.
+- **Upgrading:** run `d2s init --force` to get the updated skills, or `/plugin update` if you use the plugin.
+
 ## 0.10.0 (2026-11-27)
 
 The handoff stays true to what was approved.

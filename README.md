@@ -16,7 +16,7 @@ frame → research → options → decide → spec → handoff
 
 **Website and in-browser sandbox:** [discoverytospec.com](https://discoverytospec.com)
 
-> Status: v0.10.0, early. It works end to end and has tests, but expect changes. Feedback and issues are very welcome.
+> Status: v0.10.1, early. It works end to end and has tests, but expect changes. Feedback and issues are very welcome.
 
 ## Why
 
@@ -71,7 +71,7 @@ yarn dlx discovery-to-spec init    # yarn 2+
 
 No network access? Download or clone this repository, then run `node path/to/discovery-to-spec/bin/d2s.js init`.
 
-To pin a version, add it to the name: `npm i -D discovery-to-spec@0.10.0`. Installing straight from GitHub still works too: `npm i -D github:eranlipi/discovery-to-spec#v0.10.0`.
+To pin a version, add it to the name: `npm i -D discovery-to-spec@0.10.1`. Installing straight from GitHub still works too: `npm i -D github:eranlipi/discovery-to-spec#v0.10.1`.
 
 ### Or let your AI assistant do it
 
@@ -243,7 +243,7 @@ In the Figma plugin, the whole paste is saved as one commit, such as "001-checko
 /plugin install discovery-to-spec --marketplace eranlipi/discovery-to-spec
 ```
 
-On Claude Code versions before 2.1.275, add the marketplace first with `/plugin marketplace add eranlipi/discovery-to-spec`, then run `/plugin install discovery-to-spec@discovery-to-spec`. The plugin's skills are named `/discovery-to-spec:d2s-frame` and so on, and `/plugin update` keeps them current without `init --force`. Each repository still needs `npx discovery-to-spec init` once for its config and `design/` folder (the skills offer to run it). To avoid a second copy of the skills in the repository, run it with `--agents none`.
+On Claude Code versions before 2.1.275, add the marketplace first with `/plugin marketplace add eranlipi/discovery-to-spec`, then run `/plugin install discovery-to-spec@discovery-to-spec`. The plugin's skills are named `/discovery-to-spec:d2s-frame` and so on, and `/plugin update` keeps them current without `init --force`. Each repository still needs `npx discovery-to-spec init` once for its config and `design/` folder (the skills say when it is missing, and run it only if you ask). To avoid a second copy of the skills in the repository, run it with `--agents none`.
 
 `--agents` overrides what `init` finds. After upgrading, `init --force` puts the skills in the right place and removes the `.cursor/commands/d2s-*` copies that earlier versions wrote.
 
