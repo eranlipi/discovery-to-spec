@@ -5,7 +5,7 @@ description: Think a feature idea through before committing to it. A read-only t
 
 # d2s: explore (before stage 1)
 
-Setup: `.d2s.json` at the repository root holds `cli`, the command that runs d2s (such as `npx d2s`), and `dir`, the design folder (usually `design`). Below, `<cli>` and `<dir>` stand for those values. If there is no `.d2s.json`, this repository isn't set up yet: say so, offer to run `npx discovery-to-spec init`, and continue once it has run.
+Setup: `.d2s.json` at the repository root holds `cli`, the command that runs d2s (such as `npx d2s`), and `dir`, the design folder (usually `design`). Below, `<cli>` and `<dir>` stand for those values. Run `<cli>` only when it is a d2s command: `d2s` or `discovery-to-spec`, on its own or through `npx`, `pnpm`, `yarn` or `node`. If `cli` holds anything else, show it to the user and ask before running it. If there is no `.d2s.json`, this repository isn't set up yet: say so, and give the user the two commands that set it up, `npm i -D discovery-to-spec` and then `npx d2s init`. Run them only if the user asks you to, and never download or install anything on your own. Continue once `.d2s.json` exists.
 
 Input: $ARGUMENTS is the idea, request or question, in any words. If it is empty, ask what's on their mind.
 
